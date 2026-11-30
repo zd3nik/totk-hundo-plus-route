@@ -8076,7 +8076,8 @@ _route:
          notes: Take pic
       - _Location::HebraCanyonMine:
          hide-icon-on-map: true
-      - _Lightroot::Narusis
+      - _Lightroot::Narusis:
+         notes: Take pic of Colgera
       - _Enemy<Colgera>:
          coord: [-2266.56, -710.87, 3266.33]
       - _LockedChest::D20
