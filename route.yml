@@ -5265,7 +5265,7 @@ _route:
       - _GoddessStatue::Lurelin
       - _SideQuest::DadsBlueShirt:
          coord: [2892, 0, -3435]
-      - _Npc<Kinav>:
+      - _Npc::Kinov:
          coord: [2876.02, 111.96, -3421.13]
          comment: Answer his questions to get items
       - _Shop::Restaurant:
