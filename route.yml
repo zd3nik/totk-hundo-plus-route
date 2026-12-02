@@ -7349,7 +7349,7 @@ _route:
       - _Korok::LB30::Start
       - _Korok::LB36
 
-   - Rescue Ornest the Hornist:
+   - Rescue the Hornist:
       - _Korok::LB33
       - _Korok::LB30::End
       - _Korok::LB31
