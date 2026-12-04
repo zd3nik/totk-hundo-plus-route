@@ -8143,6 +8143,7 @@ _route:
          coord: [535, 16, -1195]
          comment: Cook raw meat + rice + salt
       - _Korok::PF02
+      - _Enemy::Hinox::GC05
       - _Npc::Penn_15
       - _Shrine<Unlock Tajikats Shrine>:
          coord: [343.86, 135.7, -1009.03]
@@ -8217,7 +8218,6 @@ _route:
       - _Well::BottomlessPond
       - _Korok::PF03::Start
       - _Location::HorwellBridge
-      - _Enemy::Hinox::GC05
       - _Addison::A40
       - _Location::EagusBridge:
          coord: [947, 99, -980]
